@@ -1,0 +1,5 @@
+aiogram==3.13.0
+aiohttp
+aiohttp_socks
+aiosqlite
+python-dotenv
